@@ -13,7 +13,17 @@ useEffect(() =>{
     console.log('Ocorre quando renderizar.')
 });
 
+useEffect(() =>{
+    console.log('Ocorre quando renderizar primeira vez.')
+},[]);
 
+useEffect(() =>{
+    console.log('Ocorre quando renderizar o Contar')
+},[contar]);
+
+useEffect(() =>{
+    document.title = titulo + contar
+}, [contar]);
 
 }
 
